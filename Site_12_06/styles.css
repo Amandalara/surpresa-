@@ -7,7 +7,7 @@
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   min-height: 100vh;
-  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  background: linear-gradient(135deg, #fecaca, #ee8c8c);
   color: #1f2937;
 }
 
@@ -68,7 +68,7 @@ p {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #f59e0b;
+  background: #c55050;
   color: white;
   text-decoration: none;
   padding: 14px 24px;
@@ -78,7 +78,7 @@ p {
 }
 
 .button:hover {
-  background: #ea580c;
+  background: #b91c1c;
   transform: translateY(-2px);
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
 }
@@ -86,7 +86,7 @@ p {
 .footer {
   text-align: center;
   margin-top: 28px;
-  color: #525252;
+  color: #ffe7e7;
 }
 
 @media (max-width: 640px) {
@@ -94,7 +94,51 @@ p {
     padding: 24px 16px;
   }
 
+  .button-group {
+    justify-content: center;
+  }
+
   .button {
     width: 100%;
   }
+}
+
+.page-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-top: 30px;
+}
+
+.page-navigation a,
+.page-navigation span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.page-navigation a {
+  background: rgba(220, 38, 38, 0.2);
+  color: #dc2626;
+  border: 2px solid #dc2626;
+}
+
+.page-navigation a:hover {
+  background: #dc2626;
+  color: white;
+  transform: scale(1.1);
+}
+
+.page-navigation .active {
+  background: #dc2626;
+  color: white;
+  border: 2px solid #dc2626;
 }
